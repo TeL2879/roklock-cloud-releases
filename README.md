@@ -6,15 +6,22 @@ ROK Desktop 云机版专用下载仓库，与国服模拟器版分开更新。
 
 ## 下载
 
-[ROK Desktop 云机版 v1.3.0](https://github.com/TeL2879/roklock-cloud-releases/releases/tag/v1.3.0)
+[ROK Desktop 云机版 v1.3.1](https://github.com/TeL2879/roklock-cloud-releases/releases/tag/v1.3.1)
 
 文件：
 
-`ROK-Cloud-Secure-1.3.0.exe`
+`ROK-Cloud-Secure-1.3.1.exe`
 
 SHA256：
 
-`D61754CC345D5D0D2B35D15F84F5A3FF5D3226FBA356481FABF1F89EB4DC7FCB`
+`65ACDDBD757A9912D907185C9115EF44137387017D9304BF0F0B7127844DFBB1`
+
+## 更新内容
+
+- 队列状态改为圆形采样，蓝/绿/红三态识别修复。
+- 所有开启“返回原点”的路线触发返程后 5 秒自动暂停。
+- 断点区域新增重跑说明。
+- 清理旧模板链路，减少并发检测。
 
 ## 授权
 
@@ -26,11 +33,8 @@ SHA256：
 
 QQ 群：1136359964
 
-加群获取更新通知、使用交流和售后支持。
-
 ## 注意
 
 - Windows 10/11 64 位。
 - 首次启动需要解密运行包，请勿关闭窗口。
 - 当前安装包未做代码签名，Windows 可能提示 SmartScreen。
-- 云机窗口建议保持 1920×1080，并固定在屏幕左上角。
